@@ -23,13 +23,11 @@ Technologies:
 - JavaScript
 - MySQL
 
-### 💳 Java Banking Application
-Desktop banking system built using Java Swing.
+### 🍕 Pizza Ordering System
+Simple food ordering system.
 
-Features:
-- Account creation
-- Deposits & withdrawals
-- Balance tracking
+Technologies:
+- Java
 
 
 ### 🎬 Movie Recommendation System
