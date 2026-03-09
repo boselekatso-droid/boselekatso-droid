@@ -23,7 +23,7 @@ Technologies:
 - JavaScript
 - MySQL
 
-### 🍕 Pizza Ordering System
+### 🍕 Pizza Ordering System( Netbeans)
 Simple food ordering system.
 
 Technologies:
