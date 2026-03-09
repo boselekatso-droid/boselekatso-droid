@@ -1,16 +1,46 @@
-## Hi there 👋
+## Hi there, I'm Katso Bosele 👋
 
-<!--
-**boselekatso-droid/boselekatso-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ICT Graduate – Web & Application Development  
+💻 Aspiring Software Developer  
+📍 South Africa  
 
-Here are some ideas to get you started:
+## 👨‍💻 Skills
+- Java
+- Python
+- JavaScript
+- HTML & CSS
+- SQL / MySQL
+- Object-Oriented Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### 🏫 School Management System
+A web-based system for managing students, teachers and results.
+
+Technologies:
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+### 💳 Java Banking Application
+Desktop banking system built using Java Swing.
+
+Features:
+- Account creation
+- Deposits & withdrawals
+- Balance tracking
+
+
+### 🎬 Movie Recommendation System
+(AI-Assissted)
+Recommends movies based on user preferences.
+
+Technologies:
+- Python
+- Data filtering
+
+## 📫 Contact Me
+
+Email: Boselekatso@email.com  
+ 
